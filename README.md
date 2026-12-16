@@ -1,5 +1,10 @@
 # **Scilla — An Interactive Solana CLI**
 
+> [!NOTE]
+> **This repository is archived and no longer actively maintained.** Scilla started as an experiment in rethinking the Solana CLI: replacing long, flag-heavy commands with a guided, interactive terminal shell. While interactive prompts reduced friction for humans exploring unfamiliar commands, we found that this design does not work well for AI agents.
+>
+> We are concluding this phase of the experiment and carrying what we learned forward into future tooling. Thank you to everyone who tried Scilla, shared feedback, or contributed.
+
 **Scilla** is a fast, developer-friendly interactive command-line interface for Solana.
 Instead of manually typing long CLI flags, Scilla uses intelligent prompting to help you build and execute commands seamlessly — making the workflow far less tedious.
 
